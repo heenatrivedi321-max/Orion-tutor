@@ -1,0 +1,8 @@
+{
+  "name": "Focus Flow ",
+  "description": "A compassionate, AI-powered math tutor that helps you solve problems step-by-step using visual analysis and deep reasoning.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
